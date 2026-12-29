@@ -30,7 +30,7 @@ NEON_KPI_PRO/
 pip install -r requirements.txt
 streamlit run app.py
 
-Open http://localhost:8501 in your browser.
+Open http://localhost:8502 in your browser.
 
 📊 Dataset
 The included dataset contains 540 synthetic daily records with revenue, active/new users, conversion, churn, marketing spend, support tickets and uptime.
